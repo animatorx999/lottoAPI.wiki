@@ -6,4 +6,16 @@ Once you have prepare to integrate with our LOTTECH Lotto API, our technical per
   <tr><td>Service Prefix</td><td>Prefix use by our service partner to call our API</td></tr>
   <tr><td>Service Upline</td><td>Service Upline use by our service partner to call our API</td></tr>
   <tr><td>Service Encrytion Key</td><td>Encrytion Key use by our service partner to call our API</td></tr>
+  <tr><td>Service IP Whitelist</td><td>Please provide us the Server IP listing which you would call from </td></tr>
+</table>
+
+ 
+
+<table>
+  <tr><th colspan="2">Staging Key Parameters</th></tr>
+  <tr><th>Parameters Names</th><th>Parameters</th></tr>
+  <tr><td>Service Domain</td><td>http://www.lttechstaging.pw</td></tr>
+  <tr><td>Service Prefix</td><td>lt</td></tr>
+  <tr><td>Service Upline</td><td>lt_demo01 </td></tr>
+  <tr><td>Service Encrytion Key</td><td> 96zq6qQMQ3WX </td></tr>
 </table>

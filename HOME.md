@@ -4,4 +4,5 @@ The Lottech lotto API is library to enable third party user to easily integrate 
 
 The following Page demonstrate how you would accomplish common tasks with our Lottech Lotto API.
 
-[Service Registration Credential](https://github.com/animatorx999/lottoAPI/wiki/Service-Registrations-Credential)
+[Credential Registration](https://github.com/animatorx999/lottoAPI/wiki/Service-Registrations-Credential)
+[Credential Creation](https://github.com/animatorx999/lottoAPI/wiki/2.-Credential-Creation)

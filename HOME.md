@@ -16,6 +16,7 @@ The following Page demonstrate how you would accomplish common tasks with our Lo
 [Get Transfer Records](https://github.com/animatorx999/lottoAPI/wiki/10.-Get-Transfer-Records) <br>
 [Get Game Result](https://github.com/animatorx999/lottoAPI/wiki/11.-Get-Game-Result) <br>
 [Get Game Remaining Time](https://github.com/animatorx999/lottoAPI/wiki/12.-Get-Game-Remaining-Time) <br>
+[Get Jackpot Amount](https://github.com/animatorx999/lottoAPI/wiki/13.-Get-Jackpot-Amount) <br>
 ### Version Update History:
 <table>
 <tr><th>Version</th><th>Date</th><th>Changes</th></tr>

@@ -17,7 +17,7 @@ The following Page demonstrate how you would accomplish common tasks with our Lo
 [Get Game Result](https://github.com/animatorx999/lottoAPI/wiki/11.-Get-Game-Result) <br>
 [Get Game Remaining Time](https://github.com/animatorx999/lottoAPI/wiki/12.-Get-Game-Remaining-Time) <br>
 [Get Jackpot Amount](https://github.com/animatorx999/lottoAPI/wiki/13.-Get-Jackpot-Amount) <br>
-[ADD GGL Ticket](https://github.com/animatorx999/lottoAPI/wiki/14.-ADD-GGL-Ticket) <br>
+[Add GGL Ticket](https://github.com/animatorx999/lottoAPI/wiki/14.-ADD-GGL-Ticket) <br>
 ### Version Update History:
 <table>
 <tr><th>Version</th><th>Date</th><th>Changes</th></tr>
